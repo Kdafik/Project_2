@@ -1,0 +1,1032 @@
+[
+    {
+        "name": "Middle Go/Python разработчик (M1-M2)",
+        "url": "https://api.hh.ru/vacancies/126896490?host=hh.ru",
+        "salary": {
+            "from": 500000,
+            "to": 1000000,
+            "currency": "KZT",
+            "gross": false
+        },
+        "snippet": {
+            "requirement": "<highlighttext>Python</highlighttext> 3, M1-M2. Django Rest Framework, M1-M2. Golang M1-M2. "
+        }
+    },
+    {
+        "name": "Стажер / Junior BI engenineer",
+        "url": "https://api.hh.ru/vacancies/125828331?host=hh.ru",
+        "salary": "не указана",
+        "snippet": {
+            "requirement": "знание инструментов визуализации данных (например, Power BI, Qlik) будет преимуществом. - Владение языками программирования (например, <highlighttext>Python</highlighttext>, R) приветствуется. - Стремление учиться, адаптироваться..."
+        }
+    },
+    {
+        "name": "Python Developer",
+        "url": "https://api.hh.ru/vacancies/126878951?host=hh.ru",
+        "salary": "не указана",
+        "snippet": {
+            "requirement": "Уверенно владеете <highlighttext>Python</highlighttext> и хотя бы одним из популярных асинхронных фреймворков (FastAPI, Flask, Sanic). Имеете практический опыт проектирования и разработки..."
+        }
+    },
+    {
+        "name": "Старший Python разработчик",
+        "url": "https://api.hh.ru/vacancies/126807587?host=hh.ru",
+        "salary": {
+            "from": 12000000,
+            "to": 15000000,
+            "currency": "UZS",
+            "gross": false
+        },
+        "snippet": {
+            "requirement": "КОММЕРЧЕСКИЙ ОПЫТ работы разработки на МИКРО СЕРВИСАХ не менее 5 лет обязательно; (кандидаты без опыта, писатели телеграмм ботов, монолитными проектами..."
+        }
+    },
+    {
+        "name": "Python AI Engineer (ProjectBased)",
+        "url": "https://api.hh.ru/vacancies/126879435?host=hh.ru",
+        "salary": {
+            "from": 10000000,
+            "to": 25000000,
+            "currency": "UZS",
+            "gross": true
+        },
+        "snippet": {
+            "requirement": "AI APIлар билан ишлаш: OpenAI, HuggingFace, Google Vertex AI, Azure OpenAI в.б. <highlighttext>Python</highlighttext> дастурлаш тилида камида 3 йиллик иш..."
+        }
+    },
+    {
+        "name": "Middle+ Backend-разработчик (Python)",
+        "url": "https://api.hh.ru/vacancies/126838588?host=hh.ru",
+        "salary": {
+            "from": 800000,
+            "to": 1000000,
+            "currency": "KZT",
+            "gross": false
+        },
+        "snippet": {
+            "requirement": "Уверенный опыт с FastAPI и/или Flask, Django. Умение проектировать и поддерживать REST API. Отличное знание SQL, опыт работы с..."
+        }
+    },
+    {
+        "name": "Стажёр — менеджер продукта",
+        "url": "https://api.hh.ru/vacancies/126743529?host=hh.ru",
+        "salary": {
+            "from": 80000,
+            "to": 80000,
+            "currency": "RUR",
+            "gross": true
+        },
+        "snippet": {
+            "requirement": "Опыт работы с облачными платформами (AWS, Google, Yandex, VK, Sber). Знание одного из языков программирования: <highlighttext>Python</highlighttext>, Go, Java/Scala, Bash..."
+        }
+    },
+    {
+        "name": "Python-разработчик",
+        "url": "https://api.hh.ru/vacancies/126792348?host=hh.ru",
+        "salary": {
+            "from": 180000,
+            "to": 200000,
+            "currency": "RUR",
+            "gross": false
+        },
+        "snippet": {
+            "requirement": "Опыт от 2–3 лет в разработке backend-сервисов на <highlighttext>Python</highlighttext>. Хорошее знание SQL и практический опыт работы с PostgreSQL. "
+        }
+    },
+    {
+        "name": "Тестировщик ПО (QA Engineer)",
+        "url": "https://api.hh.ru/vacancies/126879771?host=hh.ru",
+        "salary": {
+            "from": 100000,
+            "to": 150000,
+            "currency": "RUR",
+            "gross": false
+        },
+        "snippet": {
+            "requirement": "Базовые знания Git. Опыт автоматизации тестирования (<highlighttext>Python</highlighttext>) и знание фреймворков (Selenium, PyTest). Знание основ нефункционального тестирования (производительность, безопасность, юзабилити). "
+        }
+    },
+    {
+        "name": "Python Backend Developer (CRM-проект)",
+        "url": "https://api.hh.ru/vacancies/126295411?host=hh.ru",
+        "salary": {
+            "from": 140000,
+            "to": 150000,
+            "currency": "RUR",
+            "gross": true
+        },
+        "snippet": {
+            "requirement": "Ключевые навыки: Будет плюсом. Опыт в проектировании и оптимизации баз данных (PostgreSQL). Знание библиотеки Pyrogram (разработка Telegram-ботов и сервисов). "
+        }
+    },
+    {
+        "name": "Backend-разработчик (Java/Kotlin, C++, Python, Go)",
+        "url": "https://api.hh.ru/vacancies/126578560?host=hh.ru",
+        "salary": "не указана",
+        "snippet": {
+            "requirement": "Опыт разработки коммерческих приложений от 3 лет на Java/Kotlin, C++, <highlighttext>Python</highlighttext> или Go."
+        }
+    },
+    {
+        "name": "Frontend-разработчик",
+        "url": "https://api.hh.ru/vacancies/126915548?host=hh.ru",
+        "salary": {
+            "from": 3000,
+            "to": 0,
+            "currency": "BYR",
+            "gross": false
+        },
+        "snippet": {
+            "requirement": "Знания <highlighttext>Python</highlighttext> и/или JavaScript/TypeScript (на уровне написания скриптов и компонентов). Понимание основ работы с Git (клонирование репозитория, коммиты..."
+        }
+    },
+    {
+        "name": "Backend-разработчик",
+        "url": "https://api.hh.ru/vacancies/126917148?host=hh.ru",
+        "salary": "не указана",
+        "snippet": {
+            "requirement": "Коммерческий опыт от 2 лет в backend-разработке на <highlighttext>Python</highlighttext>. Опыт работы от 1,5 лет с Django и Django..."
+        }
+    },
+    {
+        "name": "QA engineer / тестировщик (middle+)",
+        "url": "https://api.hh.ru/vacancies/126701393?host=hh.ru",
+        "salary": {
+            "from": 170000,
+            "to": 200000,
+            "currency": "RUR",
+            "gross": false
+        },
+        "snippet": {
+            "requirement": "2+ года проведения тестирования коммерческого продукта. Знание принципов web-и клиент–серверных приложений. Опыт работы с Postman, Charles, SQL..."
+        }
+    },
+    {
+        "name": "Junior Data Scientist",
+        "url": "https://api.hh.ru/vacancies/126813281?host=hh.ru",
+        "salary": "не указана",
+        "snippet": {
+            "requirement": "Solid programming experience, preferably in <highlighttext>Python</highlighttext>. Decent communication/presentation skills (including the level of English good enough to interact with..."
+        }
+    },
+    {
+        "name": "Middle QA Engineer (Manual)",
+        "url": "https://api.hh.ru/vacancies/126915218?host=hh.ru",
+        "salary": "не указана",
+        "snippet": {
+            "requirement": "Пишешь средней сложности запросы в SQL, в целом умение работать с СУБД. Будет плюсом: <highlighttext>Python</highlighttext> желательно (опыт кодинга). "
+        }
+    },
+    {
+        "name": "QA Engineer (тестировщик ПО)",
+        "url": "https://api.hh.ru/vacancies/126893274?host=hh.ru",
+        "salary": "не указана",
+        "snippet": {
+            "requirement": "Навыки анализа требований и работы с документацией. Опыт написания тестов на <highlighttext>Python</highlighttext>, Java или другом языке программирования. Знание современных инструментов..."
+        }
+    },
+    {
+        "name": "Младший аналитик данных",
+        "url": "https://api.hh.ru/vacancies/126687782?host=hh.ru",
+        "salary": {
+            "from": 90000,
+            "to": 0,
+            "currency": "RUR",
+            "gross": false
+        },
+        "snippet": {
+            "requirement": "Знание <highlighttext>Python</highlighttext> и библиотеки Pandas для анализа и трансформации данных. Опыт работы с MS Excel. Понимание принципов работы с большими..."
+        }
+    },
+    {
+        "name": "Golang разработчик",
+        "url": "https://api.hh.ru/vacancies/126793057?host=hh.ru",
+        "salary": "не указана",
+        "snippet": {
+            "requirement": "Качественный опыт написания кода на Golang от 2-х лет. Опыт написания кода на <highlighttext>Python</highlighttext>. Свободное владение linux (bash, sed..."
+        }
+    },
+    {
+        "name": "Data Scientist",
+        "url": "https://api.hh.ru/vacancies/126896492?host=hh.ru",
+        "salary": "не указана",
+        "snippet": {
+            "requirement": "Уверенные знания SQL и <highlighttext>Python</highlighttext> (pandas, numpy, scikit-learn и др.). Навыки построения и валидации статистических и ML-моделей (логистическая..."
+        }
+    },
+    {
+        "name": "Middle Python-разработчик (NAD)",
+        "url": "https://api.hh.ru/vacancies/126912169?host=hh.ru",
+        "salary": "не указана",
+        "snippet": {
+            "requirement": "Опыт работы с фреймворком Django и Django REST Framework (DRF). Опыт автоматизации/написания скриптов на <highlighttext>Python</highlighttext>. Понимания принципов работы сетей. "
+        }
+    },
+    {
+        "name": "Python-разработчик",
+        "url": "https://api.hh.ru/vacancies/126876638?host=hh.ru",
+        "salary": "не указана",
+        "snippet": {
+            "requirement": "Уверенное знание <highlighttext>Python</highlighttext> (3.8+) — проектирование модулей, работа с async. Опыт с REST API (FastAPI/Flask/Django) или написанием..."
+        }
+    },
+    {
+        "name": "Руководитель отдела аналитики",
+        "url": "https://api.hh.ru/vacancies/126828010?host=hh.ru",
+        "salary": "не указана",
+        "snippet": {
+            "requirement": "...PowerPoint включая Mekko Graphics, Power BI (язык DAX), язык SQL & <highlighttext>Python</highlighttext>, MS DWH, PowBee CRM). Финансовая грамотность. Лидерские качества и..."
+        }
+    },
+    {
+        "name": "Тестировщик АБС ЦФТ и интеграционных сервисов",
+        "url": "https://api.hh.ru/vacancies/126309873?host=hh.ru",
+        "salary": "не указана",
+        "snippet": {
+            "requirement": "Базовые знания в области автоматизации тестирования (на одном из языков: Java, <highlighttext>Python</highlighttext>, C#) и понимание, где она применима. "
+        }
+    },
+    {
+        "name": "Middle Python Backend Developer",
+        "url": "https://api.hh.ru/vacancies/126689023?host=hh.ru",
+        "salary": {
+            "from": 300000,
+            "to": 600000,
+            "currency": "KZT",
+            "gross": false
+        },
+        "snippet": {
+            "requirement": "Стартап on.ai. Полезные навыки: ️ опыт работы с AI-продуктами или интеграцией AI в бизнес-процессы. ️ продуктовое мышление: как сделать удобный..."
+        }
+    },
+    {
+        "name": "Дата аналитик",
+        "url": "https://api.hh.ru/vacancies/126766988?host=hh.ru",
+        "salary": "не указана",
+        "snippet": {
+            "requirement": "Понимание принципов работы и устройства БД. Понимание принципов работы ETL-процессов. Владение SQL, владение <highlighttext>Python</highlighttext>/R. Опыт работы с BI..."
+        }
+    },
+    {
+        "name": "Middle Python Developer (в Бильбао, Испания)",
+        "url": "https://api.hh.ru/vacancies/126838883?host=hh.ru",
+        "salary": "не указана",
+        "snippet": {
+            "requirement": "4+ лет коммерческого опыта в <highlighttext>Python</highlighttext>. Отличное знание FastAPI и REST API. Опыт работы с SQL и ORM (SQLAlchemy..."
+        }
+    },
+    {
+        "name": "Data Analyst",
+        "url": "https://api.hh.ru/vacancies/126900862?host=hh.ru",
+        "salary": "не указана",
+        "snippet": {
+            "requirement": "Уверенные знания SQL (создание сложных запросов, оптимизация, работа с большими объемами данных). Навыки работы с <highlighttext>Python</highlighttext> (pandas, numpy, matplotlib, seaborn..."
+        }
+    },
+    {
+        "name": "Junior\\Middle Backend Python разработчик (FastAPI)",
+        "url": "https://api.hh.ru/vacancies/126443956?host=hh.ru",
+        "salary": {
+            "from": 50000,
+            "to": 70000,
+            "currency": "RUR",
+            "gross": true
+        },
+        "snippet": {
+            "requirement": "Уверенное знание <highlighttext>Python</highlighttext>. Опыт работы с FastAPI (подойдут pet-проекты или учебные). Знание Async <highlighttext>Python</highlighttext> (async/await). Опыт работы с..."
+        }
+    },
+    {
+        "name": "Python-разработчик",
+        "url": "https://api.hh.ru/vacancies/126923909?host=hh.ru",
+        "salary": "не указана",
+        "snippet": {
+            "requirement": "Знание ООП и структуры данных. Уверенные знания и умения работы с <highlighttext>Python</highlighttext>, Django, Django Rest Framework. Знания и умения работать..."
+        }
+    },
+    {
+        "name": "Data Scientist (junior)",
+        "url": "https://api.hh.ru/vacancies/126905966?host=hh.ru",
+        "salary": "не указана",
+        "snippet": {
+            "requirement": "Инструменты. Уверенное знание <highlighttext>python</highlighttext> (+ классический набор библиотек для анализа данных/ машинного обучения: scikit-learn, numpy, pandas, plotly/ matplotlib/ seaborn. "
+        }
+    },
+    {
+        "name": "Backend разработчик python (junior)",
+        "url": "https://api.hh.ru/vacancies/126879219?host=hh.ru",
+        "salary": {
+            "from": 0,
+            "to": 120000,
+            "currency": "RUR",
+            "gross": true
+        },
+        "snippet": {
+            "requirement": "Опыт разработки Backend (<highlighttext>Python</highlighttext>) приложений от 1 года. Опыт применения фреймворков/библиотек под <highlighttext>Python</highlighttext>. Знание паттернов проектирования: GOF, SOLID. "
+        }
+    },
+    {
+        "name": "Тестировщик ПО",
+        "url": "https://api.hh.ru/vacancies/126838587?host=hh.ru",
+        "salary": {
+            "from": 80000,
+            "to": 100000,
+            "currency": "RUR",
+            "gross": false
+        },
+        "snippet": {
+            "requirement": "Внимательность, ответственность и ориентация на результат. Будет плюсом: Опыт написания автотестов (<highlighttext>Python</highlighttext> / Pytest / Playwright / Selenium). Знание Kafka, RabbitMQ. "
+        }
+    },
+    {
+        "name": "Аналитик данных",
+        "url": "https://api.hh.ru/vacancies/126871670?host=hh.ru",
+        "salary": "не указана",
+        "snippet": {
+            "requirement": "Опыт работы в Yandex DataLens. Владение языком программирования <highlighttext>Python</highlighttext>, умение написать цикл, забрать данные по API для автоматизации сбора, статистической..."
+        }
+    },
+    {
+        "name": "Стажер-аналитик",
+        "url": "https://api.hh.ru/vacancies/126802640?host=hh.ru",
+        "salary": "не указана",
+        "snippet": {
+            "requirement": "Готовность учиться, исследовать и брать ответственность. Будет плюсом: знание SQL, <highlighttext>Python</highlighttext>, BI-систем (Power BI, Tableau), опыт учебных проектов с..."
+        }
+    },
+    {
+        "name": "Финансовый / бизнес аналитик (senior)",
+        "url": "https://api.hh.ru/vacancies/126888514?host=hh.ru",
+        "salary": {
+            "from": 400000,
+            "to": 0,
+            "currency": "RUR",
+            "gross": false
+        },
+        "snippet": {
+            "requirement": "Преимуществом станет наличие опыта автоматизации процессов и владения языком программирования <highlighttext>Python</highlighttext>. Обязателен успешный опыт расчетов и анализа юнит-экономики."
+        }
+    },
+    {
+        "name": "Senior Kotlin/Java Developer",
+        "url": "https://api.hh.ru/vacancies/126841193?host=hh.ru",
+        "salary": "не указана",
+        "snippet": {
+            "requirement": "Глубокое понимание работы протоколов передачи данных. Интерес к функциональной безопасности и кибербезопасности. Опыт и интерес к другим программным экосистемам: <highlighttext>Python</highlighttext>..."
+        }
+    },
+    {
+        "name": "Python-разработчик",
+        "url": "https://api.hh.ru/vacancies/126844374?host=hh.ru",
+        "salary": "не указана",
+        "snippet": {
+            "requirement": "2–4+ года коммерческого опыта с <highlighttext>Python</highlighttext>. Опыт разработки веб-сервисов (FastAPI или Django/DRF), уверенный REST. "
+        }
+    },
+    {
+        "name": "Системный аналитик",
+        "url": "https://api.hh.ru/vacancies/126778098?host=hh.ru",
+        "salary": {
+            "from": 160000,
+            "to": 200000,
+            "currency": "RUR",
+            "gross": false
+        },
+        "snippet": {
+            "requirement": "Высшее образование (желательно техническое или математическое). Плюсом будет знание языков программирования (например, SQL, <highlighttext>Python</highlighttext>). Понимание принципов работы реляционных баз данных. "
+        }
+    },
+    {
+        "name": "Junior Python Developer",
+        "url": "https://api.hh.ru/vacancies/126828407?host=hh.ru",
+        "salary": {
+            "from": 90000,
+            "to": 0,
+            "currency": "RUR",
+            "gross": true
+        },
+        "snippet": {
+            "requirement": "Понимание <highlighttext>Python</highlighttext> 3: ООП, типы данных, функции, менеджеры контекста. Базовый опыт работы с Django Framework (модели, представления, маршрутизация). "
+        }
+    },
+    {
+        "name": "Junior Аналитик",
+        "url": "https://api.hh.ru/vacancies/126898306?host=hh.ru",
+        "salary": "не указана",
+        "snippet": {
+            "requirement": "Опыт работы с BI-инструментами (например, Power BI, Tableau, Qlik). Базовые навыки работы с <highlighttext>Python</highlighttext> или R для анализа и..."
+        }
+    },
+    {
+        "name": "Data инженер",
+        "url": "https://api.hh.ru/vacancies/126897853?host=hh.ru",
+        "salary": {
+            "from": 600000,
+            "to": 800000,
+            "currency": "KZT",
+            "gross": false
+        },
+        "snippet": {
+            "requirement": "Опыт работы с инструментами ETL. Продвинутое знание языка программирования <highlighttext>Python</highlighttext>. Опыт работы с системами больших данных и инструментов потоковой обработки..."
+        }
+    },
+    {
+        "name": "Python разработчик",
+        "url": "https://api.hh.ru/vacancies/126794847?host=hh.ru",
+        "salary": "не указана",
+        "snippet": {
+            "requirement": "Опыт коммерческой разработки от года. Уверенное владение Django, DRF, Celery, asyncio. Опыт django-ninja будет большим плюсом. Для нас важно..."
+        }
+    },
+    {
+        "name": "Front-End / Fullstack разработчик",
+        "url": "https://api.hh.ru/vacancies/126819752?host=hh.ru",
+        "salary": "не указана",
+        "snippet": {
+            "requirement": "Опыт работы с облачными платформами (AWS, Azure, GCP) и развертыванием приложений. Знание <highlighttext>Python</highlighttext>-библиотек для обработки данных (Pandas, NumPy, Scipy). "
+        }
+    },
+    {
+        "name": "Junior Java разработчик",
+        "url": "https://api.hh.ru/vacancies/126906062?host=hh.ru",
+        "salary": "не указана",
+        "snippet": {
+            "requirement": "Знание Java Core (ООП, collections, lambda, stream, multythreads, concurrent), Git. Знание математической части: Понимание алгоритмов, рекурсии, разработка собственных алгоритмов обработки..."
+        }
+    },
+    {
+        "name": "Инженер-тестировщик (ручное тестирование)",
+        "url": "https://api.hh.ru/vacancies/126783216?host=hh.ru",
+        "salary": "не указана",
+        "snippet": {
+            "requirement": "Опыт траблшутинга сетевого оборудования и сетевых протоколов. Знание протоколов динамической маршрутизации OSPF, BGP, MPLS. Знание основ языка программирования <highlighttext>Python</highlighttext>, других..."
+        }
+    },
+    {
+        "name": "Manual QA",
+        "url": "https://api.hh.ru/vacancies/126835908?host=hh.ru",
+        "salary": "не указана",
+        "snippet": {
+            "requirement": "Иметь опыт ручного тестирования от 2-х лет. Иметь опыт работы с Linux от 2-х лет. Будет плюсом. "
+        }
+    },
+    {
+        "name": "Senior/Middle/Тестировщик ПО (вендор, импортозамещение, инфраструктурное ПО, каталоги на Linux)",
+        "url": "https://api.hh.ru/vacancies/126536869?host=hh.ru",
+        "salary": "не указана",
+        "snippet": {
+            "requirement": "Знакомство c механизмами безопасности в ОС Linux (Kerberos, GSSAPI, SSH). Знакомство с синтаксисом <highlighttext>Python</highlighttext>/JS, умение программировать. Опыт составления и..."
+        }
+    },
+    {
+        "name": "Middle/middle+ python developer",
+        "url": "https://api.hh.ru/vacancies/126927445?host=hh.ru",
+        "salary": "не указана",
+        "snippet": {
+            "requirement": "Уверенные знания <highlighttext>Python</highlighttext> и понимание принципов работы современных backend-систем. Опыт разработки асинхронных сервисов на FastAPI/FastStream или близких технологиях. "
+        }
+    },
+    {
+        "name": "Haq to'lanadigan ish o'rganuvchi (DevOps)",
+        "url": "https://api.hh.ru/vacancies/126670327?host=hh.ru",
+        "salary": "не указана",
+        "snippet": {
+            "requirement": "Tarmoq asoslari IP, DNS, ping, curl kabi buyruqlarni bilish. Dasturlash <highlighttext>Python</highlighttext> yoki Bash’da oddiy skript yozish. Docker container va..."
+        }
+    },
+    {
+        "name": "Разработчик Python (Django)",
+        "url": "https://api.hh.ru/vacancies/126922590?host=hh.ru",
+        "salary": {
+            "from": 0,
+            "to": 150000,
+            "currency": "RUR",
+            "gross": false
+        },
+        "snippet": {
+            "requirement": "Уверенные знания <highlighttext>Python</highlighttext>, Django, DRF, PostgreSQL, Celery. Умение оптимизировать код и SQL запросы. Умение погружаться в бизнес-требования."
+        }
+    },
+    {
+        "name": "Бизнес-аналитик (Визуализация)",
+        "url": "https://api.hh.ru/vacancies/126907473?host=hh.ru",
+        "salary": "не указана",
+        "snippet": {
+            "requirement": "Владение Excel на продвинутом уровне. Приветствуется: опыт работы с OLAP-кубами, <highlighttext>Python</highlighttext>/R для аналитики, базовое знание принципов DWH. "
+        }
+    },
+    {
+        "name": "Системный аналитик",
+        "url": "https://api.hh.ru/vacancies/126838322?host=hh.ru",
+        "salary": {
+            "from": 200000,
+            "to": 0,
+            "currency": "RUR",
+            "gross": false
+        },
+        "snippet": {
+            "requirement": "Опыт работы аналитиком (системным, бизнес- или fullstack) от 3 лет в IT-продуктах. Понимание процессов e-commerce / маркетплейсов (Wildberries, Ozon..."
+        }
+    },
+    {
+        "name": "QA automation engineer",
+        "url": "https://api.hh.ru/vacancies/123260135?host=hh.ru",
+        "salary": "не указана",
+        "snippet": {
+            "requirement": "Понимание REST-архитектуры. Хорошее знание <highlighttext>Python</highlighttext>. Опыт работы с Docker. Опыт работы с CI (Teamcity). Опыт работы с системами контроля..."
+        }
+    },
+    {
+        "name": "ML инженер",
+        "url": "https://api.hh.ru/vacancies/126924943?host=hh.ru",
+        "salary": "не указана",
+        "snippet": {
+            "requirement": "Владение <highlighttext>Python</highlighttext>, уверенное знание стандартной библиотеки. Опыт работы с NumPy, Pandas, Scikit-learn. Опыт в одном из фреймворков: TensorFlow или..."
+        }
+    },
+    {
+        "name": "Python-разработчик",
+        "url": "https://api.hh.ru/vacancies/126913479?host=hh.ru",
+        "salary": {
+            "from": 0,
+            "to": 250000,
+            "currency": "RUR",
+            "gross": true
+        },
+        "snippet": {
+            "requirement": "Коммерческий опыт разработки веб-сервисов - от 3-х лет. Уверенный опыт работы с <highlighttext>Python</highlighttext> 3, asyncio (async/await), веб-фреймоворками..."
+        }
+    },
+    {
+        "name": "Trainee/Intern/Junior Python backend developer",
+        "url": "https://api.hh.ru/vacancies/126927559?host=hh.ru",
+        "salary": {
+            "from": 20000,
+            "to": 40000,
+            "currency": "RUR",
+            "gross": true
+        },
+        "snippet": {
+            "requirement": "Для этого мы ищем начинающего, сообразительного, шустрого, амбициозного интерна-джуна питониста. Опыт в коммерческой разработке не требуется – важнее навык быстро..."
+        }
+    },
+    {
+        "name": "QA Engineer",
+        "url": "https://api.hh.ru/vacancies/126886136?host=hh.ru",
+        "salary": "не указана",
+        "snippet": {
+            "requirement": "Имеет опыт работы с микросервисной backend архитектурой. Имеет опыт тестирования мобильных приложений (iOS/Android) или веб-приложений. Имеет опыт работы..."
+        }
+    },
+    {
+        "name": "Инженер по тестированию ПО",
+        "url": "https://api.hh.ru/vacancies/126111343?host=hh.ru",
+        "salary": {
+            "from": 160000,
+            "to": 200000,
+            "currency": "RUR",
+            "gross": false
+        },
+        "snippet": {
+            "requirement": "Опыт ручного тестирования. Опыт автоматизации тестирования на <highlighttext>Python</highlighttext>. Понимание принципов работы веб-приложений, микросервисной архитектуры и асинхронного взаимодействия. "
+        }
+    },
+    {
+        "name": "Технический директор в Финтех (СТО)",
+        "url": "https://api.hh.ru/vacancies/126834003?host=hh.ru",
+        "salary": "не указана",
+        "snippet": {
+            "requirement": "Знание методологий: Agile, Scrum, Kanban. - Понимание микросервисной архитектуры. - Опыт работы с <highlighttext>Python</highlighttext>/FastAPI (желательно). - Знание CI/CD, Docker, Kubernetes. - "
+        }
+    },
+    {
+        "name": "Дата-инженер/дата-аналитик",
+        "url": "https://api.hh.ru/vacancies/126758283?host=hh.ru",
+        "salary": "не указана",
+        "snippet": {
+            "requirement": "Опыт оптимизации и написания SQL запросов (СTE, оконные функции, вложенные запросы, джоины и другие). Уверенные знания <highlighttext>Python</highlighttext>, Airflow, Docker, Power..."
+        }
+    },
+    {
+        "name": "Инженер по тестированию (QA Engineer)",
+        "url": "https://api.hh.ru/vacancies/126833425?host=hh.ru",
+        "salary": {
+            "from": 71500,
+            "to": 92500,
+            "currency": "RUR",
+            "gross": true
+        },
+        "snippet": {
+            "requirement": "Будет плюсом: Опыт работы с системами контроля версий (например, Git). Знание <highlighttext>Python</highlighttext>. Знакомство с инструментами автоматизации тестирования (Selenium, Requests, PyTest..."
+        }
+    },
+    {
+        "name": "Инженер-тестировщик УСПД",
+        "url": "https://api.hh.ru/vacancies/126934779?host=hh.ru",
+        "salary": "не указана",
+        "snippet": {
+            "requirement": "...и точно намного интересней, чем можно предположить. Базовые навыки тестирования - приветствуются. Знание языка <highlighttext>Python</highlighttext> – приветствуется. Работа с ОС Linux - приветствуется."
+        }
+    },
+    {
+        "name": "Стажёр Data Science, Антибот, Ozon Tech",
+        "url": "https://api.hh.ru/vacancies/126838975?host=hh.ru",
+        "salary": "не указана",
+        "snippet": {
+            "requirement": "Хорошее знание <highlighttext>Python</highlighttext> и основных библиотек для работы с данными и ML-моделями (pytorch, pandas, numpy, sklearn). Уверенное знания SQL. "
+        }
+    },
+    {
+        "name": "Python-разработчик",
+        "url": "https://api.hh.ru/vacancies/126665362?host=hh.ru",
+        "salary": {
+            "from": 250000,
+            "to": 0,
+            "currency": "RUR",
+            "gross": true
+        },
+        "snippet": {
+            "requirement": "Опыт коммерческой разработки на <highlighttext>Python</highlighttext> от 2–3 лет, с акцентом на backendразработку. Глубокие знания асинхронного программирования (asyncio, aiohttp) и..."
+        }
+    },
+    {
+        "name": "Младший аналитик (автоматизация отчетности)",
+        "url": "https://api.hh.ru/vacancies/126835324?host=hh.ru",
+        "salary": {
+            "from": 0,
+            "to": 100000,
+            "currency": "RUR",
+            "gross": true
+        },
+        "snippet": {
+            "requirement": "Понимание принципов работы СУБД и умение писать SQL-запросы (включая CTE). Знание <highlighttext>Python</highlighttext>: основы, ООП, библиотеки для анализа данных (pandas..."
+        }
+    },
+    {
+        "name": "Программист Python junior",
+        "url": "https://api.hh.ru/vacancies/126716662?host=hh.ru",
+        "salary": {
+            "from": 100000,
+            "to": 150000,
+            "currency": "RUR",
+            "gross": true
+        },
+        "snippet": {
+            "requirement": "<highlighttext>Python</highlighttext> (asyncio, aiohttp, Tornado). Навыки работы с Linux (командная строка, API). Хорошее знание паттернов проектирования, структур данных и классических алгоритмов. "
+        }
+    },
+    {
+        "name": "QA Automation Engineer (Python)",
+        "url": "https://api.hh.ru/vacancies/126911479?host=hh.ru",
+        "salary": {
+            "from": 150000,
+            "to": 0,
+            "currency": "RUR",
+            "gross": false
+        },
+        "snippet": {
+            "requirement": "Опыт написания автотестов от 1-го года на <highlighttext>Python</highlighttext>, знание Pytest. Опыт написания технической документации. Опыт работы в GitLab. "
+        }
+    },
+    {
+        "name": "Data Scientist (Junior)",
+        "url": "https://api.hh.ru/vacancies/126718438?host=hh.ru",
+        "salary": {
+            "from": 0,
+            "to": 100000,
+            "currency": "RUR",
+            "gross": false
+        },
+        "snippet": {
+            "requirement": "Высшее образование (математическое, техническое). Возможность работать полную рабочую неделю. Знание современных архитектур нейросетей. Понимание как устроены классические алгоритмы машинного обучения..."
+        }
+    },
+    {
+        "name": "QA Manual Engineer (Middle) / Инженер-тестировщик (ручное тестирование)",
+        "url": "https://api.hh.ru/vacancies/126781578?host=hh.ru",
+        "salary": "не указана",
+        "snippet": {
+            "requirement": "Опыт UI/UX тестирования, тестирования API. Базовые знания <highlighttext>Python</highlighttext> / Java / Kotlin. Практические навыки работы с Docker и Gitlab."
+        }
+    },
+    {
+        "name": "Python разработчик (разработчик логики)",
+        "url": "https://api.hh.ru/vacancies/126872892?host=hh.ru",
+        "salary": "не указана",
+        "snippet": {
+            "requirement": "Опыт работы с Docker, HTTP запросами, Git. Опыт работы с РostgreSQL, SQLAlchemy в <highlighttext>Python</highlighttext>. Будет преимуществом опыт с MongoDB. "
+        }
+    },
+    {
+        "name": "Тестировщик",
+        "url": "https://api.hh.ru/vacancies/126896646?host=hh.ru",
+        "salary": {
+            "from": 70000,
+            "to": 100000,
+            "currency": "RUR",
+            "gross": false
+        },
+        "snippet": {
+            "requirement": "Опыт работы на коммерческих проектах от 3-х лет. Профильное образование. Уверенные знания методологий, процесса разработки и тестирования ПО. "
+        }
+    },
+    {
+        "name": "Python-разработчик",
+        "url": "https://api.hh.ru/vacancies/126917550?host=hh.ru",
+        "salary": "не указана",
+        "snippet": {
+            "requirement": "Умение писать качественный, понятный и расширяемый код. SQL + опыт работы с базами данных. Уверенные знания Linux/MacOs. "
+        }
+    },
+    {
+        "name": "Системный администратор Linux / DevOps",
+        "url": "https://api.hh.ru/vacancies/126831950?host=hh.ru",
+        "salary": {
+            "from": 120000,
+            "to": 150000,
+            "currency": "RUR",
+            "gross": false
+        },
+        "snippet": {
+            "requirement": "Способность четко объяснять свои решения и договариваться с коллегами. Умение писать скрипты bash и <highlighttext>Python</highlighttext>. Опыт работы с Kafka, Ansible."
+        }
+    },
+    {
+        "name": "Junior Backend разработчик",
+        "url": "https://api.hh.ru/vacancies/126653083?host=hh.ru",
+        "salary": {
+            "from": 250000,
+            "to": 400000,
+            "currency": "KZT",
+            "gross": false
+        },
+        "snippet": {
+            "requirement": "<highlighttext>Python</highlighttext> 3, ООП, базовое asyncio. Опыт c Docker и Git. Базы данных: PostgreSQL (CRUD), плюс Redis как кеш. "
+        }
+    },
+    {
+        "name": "Промпт-инженер / AI-креатор",
+        "url": "https://api.hh.ru/vacancies/126705471?host=hh.ru",
+        "salary": "не указана",
+        "snippet": {
+            "requirement": "Опыт тестирования и улучшения результатов (итерации, negative prompts, контроль деталей). Базовые навыки <highlighttext>Python</highlighttext> или workflow-инструментов для автоматизации и интеграции. "
+        }
+    },
+    {
+        "name": "Младший аналитик",
+        "url": "https://api.hh.ru/vacancies/126841229?host=hh.ru",
+        "salary": {
+            "from": 50000,
+            "to": 0,
+            "currency": "RUR",
+            "gross": false
+        },
+        "snippet": {
+            "requirement": "...либо профильные курсы. Рассмотрим кандидатов без опыта, но опыт в рознице (любая должность) будет плюсом. HardSkills: SQL, <highlighttext>PYTHON</highlighttext>, Excel, BI."
+        }
+    },
+    {
+        "name": "Аналитик данных (WB)",
+        "url": "https://api.hh.ru/vacancies/126101754?host=hh.ru",
+        "salary": {
+            "from": 100000,
+            "to": 150000,
+            "currency": "RUR",
+            "gross": false
+        },
+        "snippet": {
+            "requirement": "Опыт работы с АРІ. Базовые знания SQL (SELECT, JOIN, агрегации). DataLens. <highlighttext>Python</highlighttext> (pandas, requests, gspread). Понимание принципов ETL. Аналитическое мышление. "
+        }
+    },
+    {
+        "name": "Аналитик данных / Продуктовый аналитик",
+        "url": "https://api.hh.ru/vacancies/126767513?host=hh.ru",
+        "salary": "не указана",
+        "snippet": {
+            "requirement": "Уверенное знание SQL (CTE, оконные функции, подзапросы). Опыт работы с <highlighttext>Python</highlighttext> (Pandas, Numpy, Prophet, etc.). Опыт работы с BI системами..."
+        }
+    },
+    {
+        "name": "Аналитик данных",
+        "url": "https://api.hh.ru/vacancies/126914446?host=hh.ru",
+        "salary": {
+            "from": 80000,
+            "to": 0,
+            "currency": "RUR",
+            "gross": false
+        },
+        "snippet": {
+            "requirement": "Будет преимуществом. Опыт работы с ETL-инструментами (например, Airflow, <highlighttext>Python</highlighttext>-скрипты, Make, Integromat). Понимание основ атрибуции и аналитики рекламных кампаний. "
+        }
+    },
+    {
+        "name": "Младший аналитик",
+        "url": "https://api.hh.ru/vacancies/126911468?host=hh.ru",
+        "salary": "не указана",
+        "snippet": {
+            "requirement": "Последний курс бакалавриата или магистратуры. Хорошая математическая подготовка. Возможность работать полный рабочий день."
+        }
+    },
+    {
+        "name": "Python-разработчик (фитнес-клуб)",
+        "url": "https://api.hh.ru/vacancies/126828244?host=hh.ru",
+        "salary": {
+            "from": 80000,
+            "to": 0,
+            "currency": "RUR",
+            "gross": true
+        },
+        "snippet": {
+            "requirement": "Что ты будешь делать: — Знание <highlighttext>Python</highlighttext> и базовых принципов веб-разработки. — Опыт работы (или учебных проектов) с Django или FastAPI. — "
+        }
+    },
+    {
+        "name": "QA/специалист тестирования (Manual)",
+        "url": "https://api.hh.ru/vacancies/126766995?host=hh.ru",
+        "salary": {
+            "from": 1200,
+            "to": 2000,
+            "currency": "USD",
+            "gross": false
+        },
+        "snippet": {
+            "requirement": "Опыт тестирования API и работы с инструментами postman, charles, swagger. Базовые знания ООП и <highlighttext>python</highlighttext>/java (рассмотрим и другие языки). "
+        }
+    },
+    {
+        "name": "Junior специалист по Data Science и машинному обучению (ML/AI)",
+        "url": "https://api.hh.ru/vacancies/126908792?host=hh.ru",
+        "salary": "не указана",
+        "snippet": {
+            "requirement": "Ключевые навыки и знания (ОБЯЗАТЕЛЬНО наличие одного из пунктов): вариант 1:уверенное базовое владение языком программирования <highlighttext>Python</highlighttext> (минимум 6 месяцев..."
+        }
+    },
+    {
+        "name": "Системный аналитик",
+        "url": "https://api.hh.ru/vacancies/126778003?host=hh.ru",
+        "salary": {
+            "from": 140000,
+            "to": 180000,
+            "currency": "RUR",
+            "gross": false
+        },
+        "snippet": {
+            "requirement": "Высшее образование (желательно техническое или математическое). Плюсом будет знание языков программирования (например, SQL, <highlighttext>Python</highlighttext>). Понимание принципов работы реляционных баз данных. "
+        }
+    },
+    {
+        "name": "Стажер, Data Analyst / Data Scientist",
+        "url": "https://api.hh.ru/vacancies/126209623?host=hh.ru",
+        "salary": "не указана",
+        "snippet": {
+            "requirement": "Хороший уровень <highlighttext>Python</highlighttext> (pandas, numpy) в части анализа и обработки данных. Понимание ООП. Хорошие знания алгоритмов, структур данных (рекурсия, деревья..."
+        }
+    },
+    {
+        "name": "QA инженер",
+        "url": "https://api.hh.ru/vacancies/126475996?host=hh.ru",
+        "salary": "не указана",
+        "snippet": {
+            "requirement": "...функциями, сниппетами и т.д.). Скриптовыми языками/языком (JS, TS, <highlighttext>Python</highlighttext>). SQL на начальном уровне (Select, Join, Where, Insert, Update..."
+        }
+    },
+    {
+        "name": "Бизнес-аналитик",
+        "url": "https://api.hh.ru/vacancies/126927261?host=hh.ru",
+        "salary": {
+            "from": 80000,
+            "to": 0,
+            "currency": "RUR",
+            "gross": false
+        },
+        "snippet": {
+            "requirement": "Понимание unit-экономики, ABC/XYZ-анализа, показателей продаж. Базовые знания <highlighttext>Python</highlighttext> и SQL. Умение решать задачи с помощью нейросетей (ChatGPT..."
+        }
+    },
+    {
+        "name": "Python-разработчик",
+        "url": "https://api.hh.ru/vacancies/126888794?host=hh.ru",
+        "salary": {
+            "from": 250000,
+            "to": 0,
+            "currency": "RUR",
+            "gross": false
+        },
+        "snippet": {
+            "requirement": "<highlighttext>Python</highlighttext> - требуемый опыт работы с реальными проектами от 3-х лет. Опыт написания модульных тестов. Необходим, хотя бы, минимальный опыт..."
+        }
+    },
+    {
+        "name": "Java разработчик",
+        "url": "https://api.hh.ru/vacancies/126856611?host=hh.ru",
+        "salary": "не указана",
+        "snippet": {
+            "requirement": "Опыт работы в финтехе или страховании. Знание Kotlin. Опыт работы с <highlighttext>Python</highlighttext>, Apache Airflow, Greenplum. Опыт работы с Keycloak. "
+        }
+    },
+    {
+        "name": "Data analyst",
+        "url": "https://api.hh.ru/vacancies/124778414?host=hh.ru",
+        "salary": "не указана",
+        "snippet": {
+            "requirement": "Отличное знание SQL (CTE, оконные функции, джойны, агрегации, оптимизация). Уверенное владение <highlighttext>Python</highlighttext> (pandas, requests, автоматизация API, простые ETL-скрипты).=. "
+        }
+    },
+    {
+        "name": "Инженер по тестированию",
+        "url": "https://api.hh.ru/vacancies/123154687?host=hh.ru",
+        "salary": "не указана",
+        "snippet": {
+            "requirement": "Опыт разработки автотестов на <highlighttext>Python</highlighttext> и знание фреймворков для тестирования (PyTest или другие). Знание теории тестирования и наличие опыта ручного..."
+        }
+    },
+    {
+        "name": "Middle PHP developer [Мой МТС СНГ, МТС Веб сервисы]",
+        "url": "https://api.hh.ru/vacancies/126924723?host=hh.ru",
+        "salary": "не указана",
+        "snippet": {
+            "requirement": "Понимание принципов работы REST, опыт проектирования API. Опыт интеграции с внешними системами. Знание <highlighttext>Python</highlighttext>/Go на базовом уровне (желательно). "
+        }
+    },
+    {
+        "name": "Владелец продукта",
+        "url": "https://api.hh.ru/vacancies/126913960?host=hh.ru",
+        "salary": "не указана",
+        "snippet": {
+            "requirement": "...<highlighttext>Python</highlighttext> (навыки анализа больших данных). Опыт постановки задач разработчикам. Навыки MS Word/ PowerPoint/ Excel/ Project / Think cell/. Jira / Confluence, <highlighttext>Python</highlighttext>..."
+        }
+    },
+    {
+        "name": "Junior Python разработчик",
+        "url": "https://api.hh.ru/vacancies/126924148?host=hh.ru",
+        "salary": {
+            "from": 0,
+            "to": 80000,
+            "currency": "RUR",
+            "gross": false
+        },
+        "snippet": {
+            "requirement": "Опыт работы в коммерческом проекте от 6 месяцев. Опыт работы с <highlighttext>Python</highlighttext> (обязательно FastAPI или Flask). Понимание принципов асинхронного программирования. "
+        }
+    },
+    {
+        "name": "Разработчик-тестировщик",
+        "url": "https://api.hh.ru/vacancies/126837800?host=hh.ru",
+        "salary": {
+            "from": 100000,
+            "to": 0,
+            "currency": "RUR",
+            "gross": false
+        },
+        "snippet": {
+            "requirement": "Уверенное владение <highlighttext>Python</highlighttext>: Вы пишете чистый, поддерживаемый код и используете его как основной инструмент для автоматизации. * Опыт в автоматизации тестирования..."
+        }
+    },
+    {
+        "name": "Backend разработчик (Django, FastAPI, Python)",
+        "url": "https://api.hh.ru/vacancies/126922085?host=hh.ru",
+        "salary": {
+            "from": 150000,
+            "to": 170000,
+            "currency": "RUR",
+            "gross": false
+        },
+        "snippet": {
+            "requirement": "Уверенное владение <highlighttext>Python</highlighttext> 3. Опыт разработки REST API, знание протоколов HTTP, WebSocket. Отличное знание Django (Django REST Framework). "
+        }
+    },
+    {
+        "name": "Java-разработчик (middle)",
+        "url": "https://api.hh.ru/vacancies/126769780?host=hh.ru",
+        "salary": {
+            "from": 140000,
+            "to": 0,
+            "currency": "RUR",
+            "gross": false
+        },
+        "snippet": {
+            "requirement": "Есть понимание принципов REST и протокола HTTP. Опыт работы с системами контейнеризации. Опыт или желание писать код на <highlighttext>Python</highlighttext>."
+        }
+    },
+    {
+        "name": "Python-разработчик",
+        "url": "https://api.hh.ru/vacancies/126795541?host=hh.ru",
+        "salary": {
+            "from": 150000,
+            "to": 0,
+            "currency": "RUR",
+            "gross": false
+        },
+        "snippet": {
+            "requirement": "Имеет уверенный опыт работы с <highlighttext>Python</highlighttext> 3+. Является экспертом в области парсинга веб-данных и знаком с его подводными..."
+        }
+    },
+    {
+        "name": "Middle Manual QA Engineer",
+        "url": "https://api.hh.ru/vacancies/126711836?host=hh.ru",
+        "salary": "не указана",
+        "snippet": {
+            "requirement": "Имеешь хороший опыт тестирования frontend и backend задач. Понимаешь CI/CD процессы, опыт работы с GitLab будет как плюс. "
+        }
+    }
+]
